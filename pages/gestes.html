@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Catalogue des éco-gestes EcoTunisie : recherchez, filtrez et composez votre défi de la semaine.">
+  <title>Éco-gestes – EcoTunisie</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+  <script src="../js/gestes.js" defer></script>
+  <script src="../js/defi.js" defer></script>
+</head>
+<body>
+  <nav aria-label="Navigation principale">
+    <div class="nav-marque">
+      <a href="../index.html" class="logo">🌿 EcoTunisie</a>
+      <button id="btn-menu" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    </div>
+    <ul id="menu-liste">
+      <li><a href="../index.html">Accueil</a></li>
+      <li><a href="gestes.html" aria-current="page">Éco-gestes</a></li>
+      <li><a href="empreinte.html">Empreinte</a></li>
+      <li><a href="rejoindre.html">Rejoindre</a></li>
+    </ul>
+    <button id="btn-theme" type="button">Changer de thème</button>
+  </nav>
+
+  <header class="bandeau bandeau-court">
+    <h1>Catalogue des éco-gestes</h1>
+    <p>Filtrez par domaine, choisissez jusqu’à 6 gestes et suivez votre défi hebdomadaire.</p>
+  </header>
+
+  <main>
+    <section id="section-catalogue" class="bloc-section">
+      <h2>Explorer les éco-gestes</h2>
+      <div class="barre-outils">
+        <div class="bloc-recherche">
+          <label for="recherche">Rechercher un éco-geste</label>
+          <input type="search" id="recherche" placeholder="Ex : douche, vélo, tri...">
+        </div>
+        <div id="filtres" role="group" aria-label="Filtrer par domaine">
+          <button type="button" class="actif" data-domaine="Tous">Tous</button>
+          <button type="button" data-domaine="Eau">Eau</button>
+          <button type="button" data-domaine="Énergie">Énergie</button>
+          <button type="button" data-domaine="Déchets">Déchets</button>
+          <button type="button" data-domaine="Transport">Transport</button>
+        </div>
+      </div>
+      <p id="compteur" class="info-compteur"></p>
+      <p id="aucun" class="cachee message-vide">Aucun éco-geste trouvé</p>
+      <div id="catalogue"></div>
+    </section>
+
+    <section id="defi" class="bloc-section panneau-defi">
+      <div class="entete-defi">
+        <h2>Mon défi de la semaine</h2>
+        <div class="actions-defi">
+          <button type="button" id="btn-tout-cocher" class="btn-secondaire-sombre">Tout cocher / décocher</button>
+          <button type="button" id="btn-imprimer" class="btn-secondaire-sombre">Imprimer mon défi</button>
+        </div>
+      </div>
+      <p id="message-defi" aria-live="polite"></p>
+      <ul id="liste-defi"></ul>
+      <div class="zone-progression">
+        <div class="barre" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div id="barre-progression"></div>
+        </div>
+        <div class="stats-defi">
+          <p id="texte-progression">0 % réalisé</p>
+          <p id="total-co2">Économie totale : 0.0 kg CO₂/mois</p>
+          <p id="niveau">Niveau : Éco-débutant</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 EcoTunisie – <a href="mailto:contact@ecotunisie.tn">contact@ecotunisie.tn</a></p>
+  </footer>
+</body>
+</html>

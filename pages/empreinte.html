@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Calculez votre empreinte carbone mensuelle avec EcoTunisie.">
+  <title>Empreinte carbone – EcoTunisie</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+  <script src="../js/empreinte.js" defer></script>
+</head>
+<body>
+  <nav aria-label="Navigation principale">
+    <div class="nav-marque">
+      <a href="../index.html" class="logo">🌿 EcoTunisie</a>
+      <button id="btn-menu" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    </div>
+    <ul id="menu-liste">
+      <li><a href="../index.html">Accueil</a></li>
+      <li><a href="gestes.html">Éco-gestes</a></li>
+      <li><a href="empreinte.html" aria-current="page">Empreinte</a></li>
+      <li><a href="rejoindre.html">Rejoindre</a></li>
+    </ul>
+    <button id="btn-theme" type="button">Changer de thème</button>
+  </nav>
+
+  <header class="bandeau bandeau-court">
+    <h1>Empreinte carbone</h1>
+    <p>Estimez vos émissions mensuelles de CO₂ et obtenez des conseils personnalisés.</p>
+  </header>
+
+  <main>
+    <section id="calculateur" class="bloc-section">
+      <h2>Calculer mon empreinte mensuelle</h2>
+      <div class="grille-calculateur">
+        <form id="form-empreinte" novalidate>
+          <div class="champ">
+            <label for="km">Kilomètres en voiture par semaine (0 à 2000)</label>
+            <input type="number" id="km" min="0" max="2000" value="50">
+          </div>
+
+          <div class="champ">
+            <label for="kwh">Électricité par mois : <strong><output id="valeur-kwh">200</output> kWh</strong></label>
+            <input type="range" id="kwh" min="0" max="500" value="200">
+          </div>
+
+          <div class="champ">
+            <label for="alimentation">Alimentation</label>
+            <select id="alimentation">
+              <option value="60">Végétarienne (60 kg CO₂/mois)</option>
+              <option value="120" selected>Mixte (120 kg CO₂/mois)</option>
+              <option value="200">Viande régulière (200 kg CO₂/mois)</option>
+            </select>
+          </div>
+
+          <div class="champ-inline">
+            <input type="checkbox" id="tri">
+            <label for="tri">Je trie mes déchets (-15 kg CO₂/mois)</label>
+          </div>
+
+          <button type="submit">Calculer mon empreinte</button>
+        </form>
+
+        <div class="colonne-resultat">
+          <p id="erreur-empreinte" class="erreur" aria-live="polite"></p>
+          <div id="resultat" class="cachee" aria-live="polite">
+            <h3>Votre bilan mensuel</h3>
+            <p id="valeur-resultat"></p>
+            <p id="categorie"></p>
+            <p id="conseil"></p>
+          </div>
+          <figure class="cadre-media">
+            <img src="../images/photo3.jpg" alt="Cycliste circulant à vélo pour réduire ses émissions liées aux transports">
+            <figcaption>Privilégier le vélo pour les trajets quotidiens réduit fortement les émissions de CO₂.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 EcoTunisie – <a href="mailto:contact@ecotunisie.tn">contact@ecotunisie.tn</a></p>
+  </footer>
+</body>
+</html>

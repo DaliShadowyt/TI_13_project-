@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rejoignez l'initiative EcoTunisie en remplissant le formulaire.">
+  <title>Rejoindre – EcoTunisie</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+  <script src="../js/rejoindre.js" defer></script>
+</head>
+<body>
+  <nav aria-label="Navigation principale">
+    <div class="nav-marque">
+      <a href="../index.html" class="logo">🌿 EcoTunisie</a>
+      <button id="btn-menu" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    </div>
+    <ul id="menu-liste">
+      <li><a href="../index.html">Accueil</a></li>
+      <li><a href="gestes.html">Éco-gestes</a></li>
+      <li><a href="empreinte.html">Empreinte</a></li>
+      <li><a href="rejoindre.html" aria-current="page">Rejoindre</a></li>
+    </ul>
+    <button id="btn-theme" type="button">Changer de thème</button>
+  </nav>
+
+  <header class="bandeau bandeau-court">
+    <h1>Rejoindre EcoTunisie</h1>
+    <p>Devenez bénévole et participez aux actions citoyennes près de chez vous.</p>
+  </header>
+
+  <main>
+    <section id="formulaire" class="bloc-section">
+      <h2>Rejoindre l’initiative</h2>
+      <div class="grille-rejoindre">
+        <form id="form-rejoindre" novalidate>
+          <div class="champ">
+            <label for="nom">Nom complet</label>
+            <input type="text" id="nom" name="nom" placeholder="Ex : Ahmed Ben Ali">
+            <span class="msg-erreur" id="erreur-nom"></span>
+          </div>
+          <div class="champ">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="exemple@domaine.tn">
+            <span class="msg-erreur" id="erreur-email"></span>
+          </div>
+          <div class="champ">
+            <label for="telephone">Téléphone (8 chiffres)</label>
+            <input type="tel" id="telephone" name="telephone" placeholder="Ex : 22334455">
+            <span class="msg-erreur" id="erreur-telephone"></span>
+          </div>
+          <div class="champ">
+            <label for="age">Âge (16 à 60 ans)</label>
+            <input type="number" id="age" name="age" min="16" max="60" placeholder="Ex : 20">
+            <span class="msg-erreur" id="erreur-age"></span>
+          </div>
+          <div class="champ">
+            <label for="domaine">Domaine préféré</label>
+            <select id="domaine" name="domaine">
+              <option value="">Choisir…</option>
+              <option value="Eau">Eau</option>
+              <option value="Énergie">Énergie</option>
+              <option value="Déchets">Déchets</option>
+              <option value="Transport">Transport</option>
+            </select>
+            <span class="msg-erreur" id="erreur-domaine"></span>
+          </div>
+          <fieldset id="dispo">
+            <legend>Disponibilité</legend>
+            <div class="groupe-radio">
+              <label for="dispo-semaine"><input type="radio" id="dispo-semaine" name="dispo" value="Semaine"> Semaine</label>
+              <label for="dispo-weekend"><input type="radio" id="dispo-weekend" name="dispo" value="Weekend"> Week-end</label>
+              <label for="dispo-deux"><input type="radio" id="dispo-deux" name="dispo" value="Les deux"> Les deux</label>
+            </div>
+            <span class="msg-erreur" id="erreur-dispo"></span>
+          </fieldset>
+          <div class="champ">
+            <label for="motivation">Motivation (minimum 20 caractères)</label>
+            <textarea id="motivation" name="motivation" rows="4" placeholder="Expliquez pourquoi vous souhaitez rejoindre EcoTunisie..."></textarea>
+            <span class="msg-erreur" id="erreur-motivation"></span>
+          </div>
+          <div class="champ">
+            <div class="champ-inline">
+              <input type="checkbox" id="conditions" name="conditions">
+              <label for="conditions">J’accepte les conditions de participation</label>
+            </div>
+            <span class="msg-erreur" id="erreur-conditions"></span>
+          </div>
+          <div class="actions-form">
+            <button type="submit">Envoyer ma candidature</button>
+            <button type="reset" class="btn-secondaire-sombre">Réinitialiser</button>
+          </div>
+        </form>
+
+        <aside class="encadre-benevole">
+          <figure class="cadre-media">
+            <img src="../images/photo1.jpg" alt="Bénévoles plantant un jeune arbre ensemble lors d’une action citoyenne">
+            <figcaption>Chaque bénévole contribue concrètement sur le terrain.</figcaption>
+          </figure>
+          <h3>Pourquoi nous rejoindre ?</h3>
+          <ul>
+            <li>Ateliers de sensibilisation dans les écoles et quartiers</li>
+            <li>Opérations de nettoyage et de reboisement</li>
+            <li>Suivi collectif des défis écologiques</li>
+          </ul>
+        </aside>
+      </div>
+      <p id="message-resultat" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 EcoTunisie – <a href="mailto:contact@ecotunisie.tn">contact@ecotunisie.tn</a></p>
+  </footer>
+</body>
+</html>
